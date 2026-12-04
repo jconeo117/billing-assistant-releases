@@ -1,6 +1,6 @@
 {
-  "version": "0.5.1",
+  "version": "0.6.0",
   "minVersion": "0.0.0",
   "url": "https://github.com/jconeo117/billing-assistant-releases/releases/latest",
-  "notes": ""
+  "notes": "Nuevo modo Validador: qué le falta a cada paciente, Excel y carpetas de Drive, informe exportable."
 }
